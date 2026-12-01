@@ -85,10 +85,10 @@ function Home() {
   // console.log(isModi);
   const renderItems = {
     modi: [
-      { firstName: "MODI's", lastName: "LANDER" }
+      { firstName: "MODI", lastName: "LANDER" }
     ],
     rahul: [
-      { firstName: "RAHUL", lastName: "LANDER" }
+      { firstName: "RAHL", lastName: "LANDER" }
     ]
   }
 
